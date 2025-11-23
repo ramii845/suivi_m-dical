@@ -1,0 +1,5 @@
+MONGO_URI = "mongodb+srv://rami:db12345@cluster0.tk2mmc8.mongodb.net/"
+MONGO_DB = "suivi_medical_db"
+SECRET_KEY = "rami0000"
+CLOUDINARY_UPLOAD_PRESET = "iit2024G4"
+CLOUDINARY_URL = "https://api.cloudinary.com/v1_1/ditzf19gl/image/upload"
