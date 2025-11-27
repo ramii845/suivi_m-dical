@@ -17,7 +17,7 @@ from pydantic import BaseModel, EmailStr
 from typing import Dict
 
 # 🔵 Création de l'application FastAPI
-app = FastAPI(title="Backend FastAPI Suivi Médical", version="1.0.0")
+app = FastAPI(title="Backend FastAPI Suivi Médical")
 
 # 🔵 CORS pour React Vite
 origins = [

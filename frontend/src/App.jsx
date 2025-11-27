@@ -1,15 +1,23 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import './App.css';
-import Login from './components/authentification/login';
+import Register from "./components/authentification/Register";
+import Medecin from "./components/pages/medecin/Medecin";
+import Secretaire from "./components/pages/secretaire/Secretaire";
+import Login from "./components/authentification/login";
+
 
 function App() {
   return (
     <Router>
       <Routes>
-        {/* Route Login */}
-        <Route path="/login" element={<Login />} />
+        {/* Auth Routes */}
+        <Route path="/login" element={<Login/>} />
+        <Route path="/register" element={<Register />} />
 
-        {/* Route par défaut */}
+        {/* Dashboard Routes */}
+        <Route path="/medecin" element={<Medecin />} />
+        <Route path="/secretaire" element={<Secretaire />} />
+
+        {/* Default */}
         <Route path="*" element={<Login />} />
       </Routes>
     </Router>
